@@ -1,0 +1,11 @@
+openai
+anthropic
+google-generativeai
+pyautogui
+opencv-python
+pytesseract
+pillow
+keyboard
+python-dotenv
+requests
+urllib3
